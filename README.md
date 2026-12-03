@@ -10,7 +10,7 @@ Proyek RESTful API sederhana untuk mengelola data buku perpustakaan, dibuat deng
 
 ## Tautan
 - **Repositori GitHub:** https://github.com/agustiani28/api-perpustakaan
-- **Video Tutorial:** https://drive.google.com/drive/folders/1n_t8lFbiTe8r9UYe-7X4dnbeJTufult_
+- **Video Tutorial:** ((https://drive.google.com/drive/folders/1n_t8lFbiTe8r9UYe-7X4dnbeJTufult_))
 
 ## Fitur
 - Melihat semua buku dan detail buku
